@@ -1,0 +1,30 @@
+{
+  "referenceDate": "2026-12-18",
+  "needs": [
+    "mobility",
+    "transport",
+    "work"
+  ],
+  "barriers": [
+    {
+      "label": "Building entrance steps only",
+      "category": "mobility",
+      "severity": 5
+    },
+    {
+      "label": "Bus stop without level boarding",
+      "category": "transport",
+      "severity": 4
+    },
+    {
+      "label": "No screen-reader friendly forms",
+      "category": "digital",
+      "severity": 3
+    },
+    {
+      "label": "Accessible restroom locked",
+      "category": "mobility",
+      "severity": 2
+    }
+  ]
+}
